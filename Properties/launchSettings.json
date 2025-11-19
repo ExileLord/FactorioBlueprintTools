@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "BlueprintTest": {
+      "commandName": "Project",
+      "commandLineArgs": "96c.gif"
+    }
+  }
+}
